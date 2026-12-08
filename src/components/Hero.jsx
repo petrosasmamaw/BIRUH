@@ -14,6 +14,12 @@ const socialIcons = {
   Instagram: 'https://cdn.simpleicons.org/instagram/3E6B15',
 }
 
+const heroCompetencies = [
+  { k: 'Web apps', v: 'React & Next.js: fast, SEO-ready, mobile-first interfaces' },
+  { k: 'Backends', v: 'Node.js APIs with PostgreSQL & MongoDB for ERP, LMS & AI tools' },
+  { k: 'Payments', v: 'Telebirr, CBE Birr & Chapa integration for Ethiopian checkout' },
+]
+
 const heroStats = [
   { value: '5+', label: 'Years' },
   { value: '8', label: 'Products' },
@@ -36,23 +42,39 @@ export default function Hero() {
               {...fadeUp(0.08)}
               className="font-mono type-caption text-brand uppercase tracking-widest mb-3 sm:mb-4 font-medium"
             >
-              Ethiopian Software · ሐረግ ቴክ
+              Hareg Tech · ሐረግ ቴክ · Bahir Dar
             </motion.p>
             <motion.h1
               {...fadeUp(0.2)}
               className="font-display type-display font-bold text-text-primary mb-4 sm:mb-5"
             >
-              Websites, Apps &amp; Software
+              Software Development Company
               <br />
-              <span className="text-brand">That Grow.</span>
+              <span className="text-brand">in Bahir Dar, Ethiopia.</span>
             </motion.h1>
             <motion.p
               {...fadeUp(0.32)}
               className="type-body text-text-secondary max-w-lg mb-5 sm:mb-6"
             >
-              We build websites, mobile apps, and AI-powered platforms for Ethiopian
-              businesses — from a single shoot to systems that scale.
+              Hareg Tech is a software company based in Bahir Dar, Ethiopia. We build ERP
+              systems, learning management systems (LMS), custom web apps, and AI tools for
+              businesses, schools, and hospitals across Ethiopia.
             </motion.p>
+
+            <motion.ul
+              {...fadeUp(0.38)}
+              className="space-y-1.5 mb-5 sm:mb-6 max-w-lg type-body-sm text-text-secondary"
+              aria-label="Core technical competencies"
+            >
+              {heroCompetencies.map((c) => (
+                <li key={c.k} className="flex gap-2">
+                  <span className="text-brand font-bold shrink-0" aria-hidden="true">✓</span>
+                  <span>
+                    <strong className="text-text-primary font-semibold">{c.k}:</strong> {c.v}
+                  </span>
+                </li>
+              ))}
+            </motion.ul>
 
             <motion.div
               {...fadeUp(0.42)}

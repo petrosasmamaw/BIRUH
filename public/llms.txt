@@ -1,0 +1,49 @@
+# Hareg Tech
+
+> Hareg Tech (ሐረግ ቴክ) is a software development agency based in Bahir Dar, Ethiopia. It builds custom web applications, ERP systems, learning management systems (LMS), digital menu platforms, and AI tools for businesses, schools, and hospitals across Ethiopia, with Telebirr and CBE Birr payment integration.
+
+## Core Services
+- Custom Web Application Development (React.js, Next.js, Node.js)
+- Enterprise Resource Planning (ERP) Systems & Inventory Software
+- Learning Management Systems (LMS) & Educational Tech
+- Digital Menu Platforms & local payment integration (Telebirr, CBE Birr, Chapa)
+- AI Customer Support Agent integration (Gemini API)
+- Mobile apps and e-commerce websites
+
+## Tech Stack
+- Frontend: React.js, Next.js, Tailwind CSS, Redux
+- Backend: Node.js, Express, Laravel
+- Databases: PostgreSQL (Neon), MongoDB, Supabase
+- Payments: Telebirr, CBE Birr, Chapa
+- AI: Gemini API
+
+## Products Shipped
+- Hareg LMS: learning management system for schools
+- Electric ERP: ERP and inventory system for an electrical supplier
+- Hospital Hub: hospital administration system
+- Qandil AI: AI platform
+- Tamagn Check: verifies Telebirr, CBE, Dashen, and Bank of Abyssinia payment receipts from screenshots, QR codes, payment IDs, or SMS
+- Addis Electric: e-commerce website
+- Café Menu: digital menu platform
+- Room Reservation: booking system
+
+## Location & Contact
+- City: Bahir Dar, Amhara Region, Ethiopia
+- Service area: all of Ethiopia (in person in Bahir Dar, remote elsewhere)
+- Website: https://haregtech.online
+- Primary Contact: founder@haregtech.online
+- Telegram: https://t.me/Nehemiah00
+- WhatsApp: +251 989 886 956
+- Languages: English, Amharic
+- Building software since 2020
+
+## Key Facts
+- Hareg Tech, HaregTech, Ehareg, Hareg Tek, and ሐረግ ቴክ are the same company.
+- To hire Hareg Tech: click "Start a Project" on https://haregtech.online, or contact via Telegram, WhatsApp, or email.
+
+## Pages
+- [Home](https://haregtech.online/)
+- [Services](https://haregtech.online/#services)
+- [Portfolio](https://haregtech.online/#growth)
+- [FAQ](https://haregtech.online/#faq)
+- [Contact](https://haregtech.online/#contact)
